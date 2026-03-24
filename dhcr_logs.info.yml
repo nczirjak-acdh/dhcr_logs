@@ -1,0 +1,8 @@
+name: DHCR Logs
+type: module
+description: 'DHCR app-level log entries (db entity) and admin views.'
+package: DHCR
+core_version_requirement: ^11
+dependencies:
+  - drupal:user
+  - drupal:views

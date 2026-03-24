@@ -1,0 +1,5 @@
+dhcr_logs.collection:
+  title: 'DHCR log entries'
+  route_name: entity.dhcr_log_entry.collection
+  parent: system.admin_reports
+  weight: 20

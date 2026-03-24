@@ -1,0 +1,3 @@
+administer dhcr logs:
+  title: 'Administer DHCR logs'
+  description: 'View and manage DHCR log entries.'
